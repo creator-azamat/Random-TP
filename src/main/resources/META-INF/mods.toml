@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="randomtp32"
+version="1.0.0"
+displayName="Random TP 32x32"
+authors="Azamat"
+description='''Made for YouTubers: teleports players to a random location within 32x32 chunks every 2 minutes.'''
+
+[[dependencies.randomtp32]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.randomtp32]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
